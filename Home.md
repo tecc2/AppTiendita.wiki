@@ -25,3 +25,7 @@
 ![Pantalla Modificar Usuario](https://www.dropbox.com/s/nyxq3eu3clthe3h/modificar_usuario.png)
 1. Este botón se deberá presionar para poder buscar un usuario. Procedimiento: sp_usuarios_buscar
 2. Este botón se deberá presionar para poder modificar un usuario. Procedimiento: sp_usuarios_modificar
+
+### Pantalla para mostrar usuarios
+![Pantalla Mostrar Usuarios](https://www.dropbox.com/s/6nvp9j3wg4su2op/mostrar_usuario.png)
+1. Cuando se cargue este datagrid deberá mostrar todos los usuarios registrados. Procedimiento: sp_usuarios_lista  
