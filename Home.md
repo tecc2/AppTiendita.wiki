@@ -6,7 +6,7 @@
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
-![Pantalla Agregar Usuario](https://previews.dropbox.com/p/thumb/AAJIoCGXzmdWviOASe4MPQFvT8BlfSrHrP6H7oB-SRZbSCM-0NTYcYs5nTMTLxSn487EsbWhA-pnXZCGWajerHflCrwK5EnuvYGl41eNuW9rvtp4Z2bKby9gD6ye4X3PpU23VowlfxndMpnkX0QNYaYWTkcJzme6F35GvLBZ3Oy-O-O0cKvL7zpT1m4hr7FS0wqTB_avGmdCF-9wGbYOkBsElvVP088d4qo30ZNz-VO72g/p.png?size=1280x960&size_mode=3)
+![Pantalla Agregar Usuario](https://www.dropbox.com/s/vhudbnzxrbthiv5/agregar_usuario.png)
 1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
 
 ### Pantalla para buscar usuarios
@@ -33,4 +33,18 @@
 
 ## Productos
 ### Pantalla para agregar productos
- 
+![Pantalla Agregar Producto](https://www.dropbox.com/s/iv7a6hlwykm2amz/agregar_productos.png)
+1. Este boton se debera presionar para poder agregar un producto. Procedimiento: sp_productos_nuevo
+
+### Pantalla para buscar productos
+![Pantalla Buscar Productos](https://www.dropbox.com/s/r0uv9h6b9vlh49d/buscar_producto.png)
+1. Este boton se debera presionar para poder buscar un producto. Procedimiento: sp_productos_existe
+
+### Pantalla para modificar productos
+![Pantalla Modificar Producto](https://www.dropbox.com/s/0zm1uxlyrho4klr/modificar_producto.png)
+1. Este boton se debera presionar para poder buscar un producto. Procedimiento: sp_productos_existe
+2. Este boton se debera presionar para poder modificar un producto. Procedimiento: sp_productos_modificar
+
+### Pantalla para mostrar productos
+![Pantalla Mostrar Productos](https://www.dropbox.com/s/u1l3uar3uc7uptb/mostrar_productos.png)
+1. Cuando se cargue este datagrid debera mostrar todos los productos que estan registrados. Procedimiento: sp_productos_lista 
