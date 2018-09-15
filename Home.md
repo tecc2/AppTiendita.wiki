@@ -6,7 +6,7 @@
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
-![Pantalla Agregar Usuario](https://www.dropbox.com/s/vhudbnzxrbthiv5/agregar_usuario.png)
+![Pantalla Agregar Usuario](https://previews.dropbox.com/p/thumb/AAJIoCGXzmdWviOASe4MPQFvT8BlfSrHrP6H7oB-SRZbSCM-0NTYcYs5nTMTLxSn487EsbWhA-pnXZCGWajerHflCrwK5EnuvYGl41eNuW9rvtp4Z2bKby9gD6ye4X3PpU23VowlfxndMpnkX0QNYaYWTkcJzme6F35GvLBZ3Oy-O-O0cKvL7zpT1m4hr7FS0wqTB_avGmdCF-9wGbYOkBsElvVP088d4qo30ZNz-VO72g/p.png?size=1280x960&size_mode=3)
 1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
 
 ### Pantalla para buscar usuarios
