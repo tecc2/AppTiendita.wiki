@@ -4,6 +4,7 @@
 # Descripción del problema
 # Requerimientos
 # Prototipado 
+## Usuarios
 ### Pantalla para agregar usuarios 
 ![Pantalla Agregar Usuario](https://www.dropbox.com/s/vhudbnzxrbthiv5/agregar_usuario.png)
 1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
@@ -28,4 +29,8 @@
 
 ### Pantalla para mostrar usuarios
 ![Pantalla Mostrar Usuarios](https://www.dropbox.com/s/6nvp9j3wg4su2op/mostrar_usuario.png)
-1. Cuando se cargue este datagrid deberá mostrar todos los usuarios registrados. Procedimiento: sp_usuarios_lista  
+1. Cuando se cargue este datagrid deberá mostrar todos los usuarios registrados. Procedimiento: sp_usuarios_lista
+
+## Productos
+### Pantalla para agregar productos
+ 
