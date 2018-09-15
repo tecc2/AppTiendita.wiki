@@ -5,8 +5,23 @@
 # Requerimientos
 # Prototipado 
 ### Pantalla para agregar usuarios 
+![Pantalla Agregar Usuario](https://www.dropbox.com/s/vhudbnzxrbthiv5/agregar_usuario.png)
+1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
 
-![Pantalla Usuario](https://www.dropbox.com/s/vhudbnzxrbthiv5/agregar_usuario.png?dl=0)
+### Pantalla para buscar usuarios
+![Pantalla Buscar Usuario](https://www.dropbox.com/s/f7uus9uerskv2ml/buscar_usuario.png)
+1. Este botón se deberá presionar para poder buscar a un usuario. Procedimiento: sp_usuarios_buscar
 
-   1. Este botón se deberá presionar para poder agregar a un nuevo usuario.
-      Procedimiento: sp_usuarios_nuevo
+### Pantalla para eliminar un usuario
+![Pantalla Eliminar Usuario](https://www.dropbox.com/s/5oed1llmkr9st8f/eliminar_usuario.png)
+1. Este botón se deberá presionar para poder buscar a un usuario. Procedimiento: sp_usuarios_buscar
+2. Este botón se deberá presionar para poder eliminar a un usuario. Procedimiento: sp_usuarios_eliminar
+
+### Pantalla para login de usuarios
+![Pantalla Login Usuario](https://www.dropbox.com/s/p2gcoo1sk3g4n4o/login_usuario.png)
+1. Este botón se deberá presionar para que el usuario pueda ingresar. Procedimiento: sp_usuarios_existe
+
+### Pantalla para modificar usuarios
+![Pantalla Modificar Usuario](https://www.dropbox.com/s/nyxq3eu3clthe3h/modificar_usuario.png)
+1. Este botón se deberá presionar para poder buscar un usuario. Procedimiento: sp_usuarios_buscar
+2. Este botón se deberá presionar para poder modificar un usuario. Procedimiento: sp_usuarios_modificar
