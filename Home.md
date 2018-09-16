@@ -46,5 +46,5 @@
 2. Este boton se debera presionar para poder modificar un producto. Procedimiento: sp_productos_modificar
 
 ### Pantalla para mostrar productos
-![Pantalla Mostrar Productos](https://www.dropbox.com/s/u1l3uar3uc7uptb/mostrar_productos.png)
+![Pantalla Mostrar Productos](https://uc7cbbc56e5dc6c578f11f69ca67.previews.dropboxusercontent.com/p/thumb/AAL2t-wxvKBpJxoMuIT5rrn2sOKG799vWRFQvWMPrOgO2lFWdb6xI2RVggu_0MW8YfZCK5UvbSc19cZFSTpe3L2L8Lyrn4dktYpb8aizmIuF7dblSKWvS-YYXjJrQjwtr-qE0lQT6VcnZM-vE3_hsEamdY6oXfKcZ3ptd8p1ZQUKhrgawn0pymtw149kJBh0Lg3fepiH46Bj_qNCYH9Ha8SV8hHXLPf5oFl_xfgwNhaaLA/p.png?size=1280x960&size_mode=3)
 1. Cuando se cargue este datagrid debera mostrar todos los productos que estan registrados. Procedimiento: sp_productos_lista 
