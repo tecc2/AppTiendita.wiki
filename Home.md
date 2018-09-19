@@ -12,7 +12,7 @@ y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
-![Pantalla Agregar Usuario](https://uc777059819e7256e8a6d4fe1f08.previews.dropboxusercontent.com/p/thumb/AAK0DDvz7wvv3rZVnkxGPln_4fCzUFmT8eVKfJcUSbEJJDvuxsxbnz_vkPRQUps-0e1jox_jHq86pEDbhWa1_uzo8LJf5ExjKwJIXlt881nHKhKDjk0Skdft_G2DQCWvL7ejLLwjUTyZmgFdrzhN3bYwoKWUzA18ZbsfeGBx5128UmWxvsAq9epUhcizj9I4L4jkc0btNBjOXaVRGzYQBX7l-e_MkzjGXG7TZ6Z9VkGU3g/p.png?size=1280x960&size_mode=3)
+![Pantalla Agregar Usuario](https://github.com/tecc2/AppTiendita/blob/master/images/avatar.jpg)
 1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
 
 ### Pantalla para buscar usuarios
