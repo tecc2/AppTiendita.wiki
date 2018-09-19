@@ -41,7 +41,7 @@
 1. Este boton se debera presionar para poder buscar un producto. Procedimiento: sp_productos_existe
 
 ### Pantalla para modificar productos
-![Pantalla Modificar Producto](https://www.dropbox.com/s/0zm1uxlyrho4klr/modificar_producto.png)
+![Pantalla Modificar Producto](https://uc6cb19865ac0d57d7786cecbf90.previews.dropboxusercontent.com/p/thumb/AAOPaIP56XFchaJqK9ChnmTV4yv2-GLJYMvB3wF17cnYrSZthoytxzSLfVKRigevzmHBmg7-8vb1_zmYyWtSb25Trhlunu7qGTQRXrAJavC6O3CNt8aQ_orIBuM8ej7oXqdEBkVpsanibqnVwAxFpL_kRjPey3kBmQQ-sOk_YwWpGulFVlFykmrMiX-7ojPF9fvhCDGtMnzqeOunuUX1kZb674tu2Sg6gOxyhlm_C9mjrw/p.png?size=1280x960&size_mode=3)
 1. Este boton se debera presionar para poder buscar un producto. Procedimiento: sp_productos_existe
 2. Este boton se debera presionar para poder modificar un producto. Procedimiento: sp_productos_modificar
 
