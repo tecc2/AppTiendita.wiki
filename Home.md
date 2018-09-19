@@ -1,7 +1,12 @@
 # Introducción
- el cliente x tiene actualmente 10 años con su tienda de abarrotes, en ella  tiene diferentes empleados trabajando,a el cliente x le interesa tener un sistemas que le permita saber el inventario de productos que se tiene, clasificar los productos por categoría, las ventas que se generan, los productos que se venden diariamente y la cantidad de ganancias que el empleado debe tener al final del día, así como los gastos que se generan, y la impresión de un comprobante  que le permita a un cliente comprobar lo que a comprado.
+ el cliente x tiene actualmente 10 años con su tienda de abarrotes, en ella  tiene diferentes empleados trabajando y atendiendo,a el cliente x le interesa tener un sistema que le permita saber el inventario de productos que se tiene, clasificar los productos por categoría, las ventas que se generan, los productos que se venden diariamente y la cantidad de ganancias que el empleado debe tener al final del día, así como los gastos que se generan, y la impresión de un comprobante  que le permita a un cliente comprobar lo que a comprado.
 # Objetivos
 desarrollar un sistema que le permita al cliente x realizar todas las tareas solicitadas de manera mas fácil, eficaz y ágil, de esta forma tener control y administración total de su tienda.
+conocer las ganancias que genera diariamente
+el inventario que se tiene
+clasificar sus productos por categoría
+conocer los productos que se venden
+y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
 # Descripción del problema
 # Requerimientos
 # Prototipado 
