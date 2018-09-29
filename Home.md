@@ -17,7 +17,7 @@ y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
-![Pantalla Agregar Usuario](https://github.com/tecc2/AppTiendita/blob/master/images/avatar.jpg)
+![Pantalla Agregar Usuario](https://github.com/tecc2/AppTiendita/blob/master/images/avatar.jpg?raw=true)
 1. Este botón se deberá presionar para poder agregar a un nuevo usuario. Procedimiento: sp_usuarios_nuevo
 
 ### Pantalla para buscar usuarios
