@@ -72,4 +72,14 @@ y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
 ### Pantalla para mostrar cajas
 ![Pantalla Mostrar Cajas](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Cajas/mostrar_cajas.png)
 1. Cuando se cargue esta data grid se mostraran todas las cajas que estén registradas. Procedimiento: sp_cajas_lista 
-  
+
+## Ventas
+### Pantalla para agregar una nueva venta
+![Pantalla Nueva Venta](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Ventas/nueva_venta.png)
+1. Este botón se deberá presionar para buscar un nuevo producto mediante el código de barras. Procedimiento: sp_productos_existe. 
+2. Este botón se deberá presionar para agregar una nueva venta. Procedimiento: sp_ventas_nuevo.
+
+## Movimientos de Caja
+### Pantalla para agregar un nuevo movimiento de caja
+![Pantalla Nuevo Movimiento de Caja](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Movimiento%20de%20Caja/nuevo_movimiento_de_caja.png)
+1. Este botón se deberá presionar para guardar un nuevo movimiento de caja. Procedimiento: sp_movimiento_caja_nuevo  
