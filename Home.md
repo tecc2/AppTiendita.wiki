@@ -57,6 +57,7 @@ cambiar el precio del producto.
 
 # Modelo de Datos
 ## Diagrama entidad Relacion
+![Diagrama Entidad Relacion](https://github.com/tecc2/AppTiendita/blob/master/images/Diagrama.png)
 ## Normalizacion
 
 # Prototipado 
