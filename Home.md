@@ -55,6 +55,10 @@ cambiar el precio del producto.
 3. Movimiento de caja por dia, caja
 4. Gastos que se identifican
 
+# Modelo de Datos
+## Diagrama entidad Relacion
+## Normalizacion
+
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
