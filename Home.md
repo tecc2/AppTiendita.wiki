@@ -55,7 +55,21 @@ y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
 ![Pantalla Modificar Producto](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Productos/modificar_producto.png)
 1. Este boton se debera presionar para poder buscar un producto. Procedimiento: sp_productos_existe
 2. Este boton se debera presionar para poder modificar un producto. Procedimiento: sp_productos_modificar
-
 ### Pantalla para mostrar productos
 ![Pantalla Mostrar Productos](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Productos/mostrar_productos.png)
 1. Cuando se cargue este datagrid debera mostrar todos los productos que estan registrados. Procedimiento: sp_productos_lista 
+
+## Cajas
+### Pantalla para la apertura de la caja
+![Pantalla Apertura Caja](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Cajas/apertura_caja.png)
+1. Este botón se deberá presionar para poder abrir una caja. Proceso: sp_cajas_nuevo
+
+### Pantalla para el cierre de la caja
+![Pantalla Cierre Caja](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Cajas/cierre_caja.png)
+1. Este botón se deberá presionar para cerrar una caja. Procedimiento: sp_cajas_modificar.
+2. Este botón se deberá presionar para buscar una caja. Procedimiento: sp_cajas_existe 
+
+### Pantalla para mostrar cajas
+![Pantalla Mostrar Cajas](https://github.com/tecc2/AppTiendita/blob/master/images/Pantallas%20apptiendita/Cajas/mostrar_cajas.png)
+1. Cuando se cargue esta data grid se mostraran todas las cajas que estén registradas. Procedimiento: sp_cajas_lista 
+  
