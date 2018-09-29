@@ -2,18 +2,59 @@
   Lorem ipsum
 </p>
 
+# Introducción 
+El presente proyecto que se esta desarrollando tiene la finalidad de poder en practica los aprendisajes obtenidos a los largo del desarrollo del semestre en la materia de Diseño e Implementacion de un Sistema de Informacion.
+De esta forma los que desarrollan este proyecto podran adquirir experiencia y diversos conocimientos referentes a la creacion de un proyecto real, asi como tambien podran observar como resolver las diversas problematicas que se presentan en el desarrollo de este tipo de proyectos.
 
-# Introducción {style=text-align:center}
- el cliente x tiene actualmente 10 años con su tienda de abarrotes, en ella  tiene diferentes empleados trabajando y atendiendo,a el cliente x le interesa tener un sistema que le permita saber el inventario de productos que se tiene, clasificar los productos por categoría, las ventas que se generan, los productos que se venden diariamente y la cantidad de ganancias que el empleado debe tener al final del día, así como los gastos que se generan, y la impresión de un comprobante  que le permita a un cliente comprobar lo que a comprado.
-# Objetivos
-desarrollar un sistema que le permita al cliente x realizar todas las tareas solicitadas de manera mas fácil, eficaz y ágil, de esta forma tener control y administración total de su tienda.
-conocer las ganancias que genera diariamente
-el inventario que se tiene
-clasificar sus productos por categoría
-conocer los productos que se venden
-y un comprobante que le permita a un cliente conocer lo que compre y sus gatos.
+# Objetivo
+Desarrollar un sistema que le permita al cliente realizar todas las tareas solicitadas de manera mas fácil, eficaz y ágil, de esta forma se logra tener control y administración total de los procedimientos que se desarrolan en su tienda. Otros objetivos son:
+* Conocer las ganancias que genera diariamente
+* Conocer el inventario que se tiene
+* Clasificar sus productos por categoría
+* Conocer los productos que se venden
+* Generar comprobante que le permita a un cliente conocer lo que compre y sus gastos.
+
 # Descripción del problema
+El cliente “X” tiene 10 años con una tienda de abarrotes, donde hay diferentes empleados que la atienden. Al cliente le interesa saber el inventario de los productos que se tienen, clasificar por categorias, las ventas que se generan, los productos que se vendieron y la cantidad que el empleado deberia de tener al final de cada día así como los gastos que se pudieran hacer, la impresión de un comprobante que permita al cliente comprobar su compra. Los empleados no pueden
+cambiar el precio del producto.
+ 
 # Requerimientos
+* Usuarios del sistema (Administrador)
+1. Datos de los usuarios
+2. Modificación y baja de los usuarios
+3. Administración de los usuarios
+
+* Movimientos de inventarios
+1. Disminución de Stock
+2. Aumento en el Stock
+3. Modificación de precio de producto (Administrador) 
+
+* Manejo de los inventarios 
+1. Caracteristicas de los productos
+2. Modificacion de datos de los productos
+3. Stock de productos
+4. Precio de Venta
+
+* Ventas de productos
+1. Encontrar rapidammente los productos
+2. Manejar ticket de venta
+3. Se pueden vender mas de un producto en un solo ticket
+4. Calculo de IVA y Total
+5. Impresion de los tickets de venta
+6. Entrada a la caja
+
+* Manejo de la Caja
+1. Gastos de la caja
+2. Balance de la caja
+3. Cierre de la caja
+4. Apertura de la caja
+
+* Reportes 
+1. Inventario 
+2. Ventas dia, semana, mes  
+3. Movimiento de caja por dia, caja
+4. Gastos que se identifican
+
 # Prototipado 
 ## Usuarios
 ### Pantalla para agregar usuarios 
