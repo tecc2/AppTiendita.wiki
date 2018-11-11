@@ -56,3 +56,39 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 3. Si el caso se da y el usuario quiere modificar la contraseña debera precionar el check box para habilitar el area de texto donde este ingresara la nueva contraseña
 4. Una vez que toda la nueva informacion sea proporcionada el usuario debera precionar el boton de modificar para modificar la informacion
 5. Si el usuario desea salir de la pantalla debera precionar el boton de salir
+
+# Modulo Numero 2: Productos
+### Pantalla de Agregar Productos
+![Pantalla Agregar Productos](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Productos/AgregarProducto.PNG)
+
+* Descripcion: Mediante esta pantalla el usuario podra agregar un nuevo registro de un producto al sistema
+
+* Funcionamiento:
+1. El usuario ingresa la informacion requerida en las areas de texto correspondientes
+2. Si el usuario desea limpiar la informacion debera precionar el boton de limpiar
+3. Una vez ingresada toda la informacion el usuario debera precionar el boton de agregar
+4. Si el usuario desea salir de la pantalla debera prerionar el boton de salir
+
+### Pantalla de Buscar/Mostrar Productos
+![Pantalla Buscar/Mostrar Productos](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Productos/BuscarMostrarProductos.PNG)
+
+* Descripcion: Esta pantalla cumple con una doble funcionalidad, la primera es poder mostrarle al usuario todos los productos que estan registrados en el sistema, y la otra funcion es permitirle al usuario poder buscar un registro de un producto mediante el codigo de barras del producto.
+
+* Funcionamiento:
+1. Cuando el usuario ingrese a la pantalla de forma automatica se cargaran en la tabla todos los registro que hay en el sistema de los productos
+2. Si el usuario debea buscar un registro debera ingresar el codigo de barras en el area de texto que esta alli
+3. Una vez ingresado el codigo de barras se debera presionar el boton de buscar, y en la tabla se mostrara el registro que coincida con la consulta
+4. Si el usuario desea buscar otro registro se debera precionar el boton de limpiar
+5. Si el usuario quiere salir de la pantalla debera presionar el boton de cancelar
+
+### Pantalla de Modificar Productos
+![Pantalla Modificar Productos](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Productos/ModificarProductos.PNG)
+
+* Descripcion: Esta pantalla le permitira al usuario modificar la informacion del registro que coincida con la busqueda antes realizada
+
+* Funcionamiento: 
+1. El usuario proporciona el codigo de barras en el area de texto correpondiente
+2. Una vez ingresado el codigo de barras se debera precionar el boton de buscar, y si se encuentra un registro que coincida su informacion aparecera en las areas de texto correponsientes
+3. Si el usuario desea limpiar la informacion debera precionar el boton de limpiar
+4. Una vez que se halla proporcionado la nueva informacion se debera precionar el boton de modificar para que se modifique la informacion del registro
+5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
