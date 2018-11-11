@@ -43,4 +43,16 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 * Funcionamiento:
 1. El usuario debe proporcionar el id del registro que esta buscando para poder hacer la consulta
 2. Para buscar el registro debera precionar el boton de buscar y en las areas de texto correpondientes aparecera la informacion del registro encontrado
-3. Si el usuario quiere salir de pantalla debera precionar el boton de salir
+3. Si el usuario quiere salir de pantalla debera precionar el boton de salir.
+
+### Pantalla Modificar Usuarios
+![Pantalla Modificar Usuarios](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Usuarios/ModificarUsuario.PNG)
+
+* Descripcion: Esta pantalla le permite al usuario modificar la informacion de un registro que coincida con la busqueda hecha
+
+* Funcionamiento: 
+1. El usuario debera proporcionar el id del registro que desee modificar
+2. Una vez ingresado el id se debera precionar el boton de buscar, y si hay alguna coincidencia la informacion del registro aparecera en las areas de texto correspondientes
+3. Si el caso se da y el usuario quiere modificar la contraseña debera precionar el check box para habilitar el area de texto donde este ingresara la nueva contraseña
+4. Una vez que toda la nueva informacion sea proporcionada el usuario debera precionar el boton de modificar para modificar la informacion
+5. Si el usuario desea salir de la pantalla debera precionar el boton de salir
