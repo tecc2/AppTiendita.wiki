@@ -94,3 +94,4 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
 
 modulo numero tres cajas 
+Pantalla de apertura de cajas 
