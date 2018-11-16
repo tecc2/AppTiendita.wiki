@@ -107,3 +107,20 @@ modulo numero tres cajas
 4. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
 5. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre. 
 
+![Pantalla de Cierre de caja]
+(https://github.com/tecc2/AppTiendita/blob/master/Cajas/Mostrar%20cajas.PNG?raw=true)
+
+*Descripcion: esta pantalla le permitira la usuario cerrar la caja cuando ya no tenga que realizar operaciones dentro de su horario de trabajo
+
+*funcionamiento
+1. el usuario registrara su id de usuario
+2. el usuario registrara el id de caja que abrió.
+3. el usuario registrara la cantidad de dinero con la que cuenta antes de cerrar la caja.
+4. una vez llenado los campos, presionara el boton aceptar para que se guarden los datos.
+5. si el usuario desea buscar los datos, presionara el boton buscar y se llenaran los campos.
+6. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
+7. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre.
+
+
+
+
