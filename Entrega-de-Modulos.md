@@ -93,8 +93,8 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 4. Una vez que se halla proporcionado la nueva informacion se debera precionar el boton de modificar para que se modifique la informacion del registro
 5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
 
-modulo numero tres cajas 
-
+#modulo numero tres: cajas 
+### pantalla apertura de caja 
 ![pantlla apertura de caja]
 (https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG)
 
@@ -107,6 +107,7 @@ modulo numero tres cajas
 4. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
 5. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre. 
 
+### pantalla cierre de caja 
 ![Pantalla de Cierre de caja]
 (https://github.com/tecc2/AppTiendita/blob/master/Cajas/Mostrar%20cajas.PNG?raw=true)
 
