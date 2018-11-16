@@ -94,14 +94,16 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
 
 modulo numero tres cajas 
-Pantalla de apertura de cajas 
-![apertura de caja](https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG)
 
-* Descripcion: esta pantalla le permitira al usuario ingresar a la caja con la que podra realizar operaciones que aga en ventas de los productos
+![pantlla apertura de caja]
+(https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG)
 
-*Funcionamiento:
+* Descripción: esta pantalla le permitirá al usuario ingresar a la caja con la que podrá realizar operaciones que aga en ventas de los productos
+
+ *Funcionamiento:
 1. el usuario proporcionara su id de registro
 2. registrara la cantidad de dinero con la que cuenta al momento.
 3. una vez llenado los datos que se piden en la ventana presionar el boton aceptar para que se registren los datos.
-4. si el usuario desea limpiar los campos, debera presionar el boton limpiar para que limpie los datos en los campos de texto.
-5. si el usuario desea salir, debera presionar el boton cancelar y saldra de la pantalla en que se encuentre. 
+4. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
+5. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre. 
+
