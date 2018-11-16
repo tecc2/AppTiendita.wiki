@@ -122,6 +122,9 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 6. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
 7. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre.
 
+###Pantalla mostrar cajas
+
+
 
 
 
