@@ -123,6 +123,10 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 7. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre.
 
 ###Pantalla mostrar cajas
+![Pantalla mostrar cajas](         AppTiendita / Cajas /Mostrar cajas.PNG       )
+
+*descripcion: en esta pantalla se le permitira al usuario ver las actividades que se han realizado en cada una de las cajas registradas en la aplicacion.
+
 
 
 
