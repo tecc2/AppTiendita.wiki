@@ -92,3 +92,5 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 3. Si el usuario desea limpiar la informacion debera precionar el boton de limpiar
 4. Una vez que se halla proporcionado la nueva informacion se debera precionar el boton de modificar para que se modifique la informacion del registro
 5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
+
+modulo numero tres cajas 
