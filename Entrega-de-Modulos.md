@@ -95,7 +95,7 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 
 modulo numero tres cajas 
 Pantalla de apertura de cajas 
-https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG
+![apertura de caja](https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG)
 
 * Descripcion: esta pantalla le permitira al usuario ingresar a la caja con la que podra realizar operaciones que aga en ventas de los productos
 
