@@ -172,8 +172,16 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 1. El usuario ingresara a la pantalla y en la tabla le aparecerán todas las ventas que se hallan realizado.  
 2. En la parte de abajo este podrá seleccionar como quiere imprimir los reportes si por día, por semana o por mes, para cada una de estas opciones se federan eligir las opciones disponibles. 
 3. Una vez seleccionada la opción deseada se deberá presionar el botón de imprimir. 
+4. Si así lo desea el usuario podrá oprimir el botón de cancelar para cerrar la pantalla. 
 
-   
+### Pantalla para Imprimir el Inventario
+![Pantalla Inventario](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Reportes%20e%20Inventario/PantallaInventario.PNG?raw=true)
 
+* Descripción: mediante esta pantalla el usuario podrá hacer la impresión del inventario de la tienda.
 
+* Funcionamiento: 
+1. El usuario ingresara a la pantalla y en la tabla se cargaran todos los registros de los productos con los que se cuenta en el inventario. 
+2. El usuario deberá presionar el botón de imprimir para imprimir el inventario
+3  Si así lo desea el usuario podrá oprimir el botón de cancelar para cerrar la pantalla. 
+ 
 
