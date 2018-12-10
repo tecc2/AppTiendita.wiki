@@ -132,8 +132,48 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 3. Una vez ingresada deberá dar clic en el botón de buscar y en la tabla se mostrara la coincidencia encontrada.
 4. Si el usuario así lo desea podrá volver a la tabla con todos los registros presionando el botón de limpiar  
 
+# Modulo Numero 4: Movimiento de caja, Ventas e Impresiones
+### Pantalla para Agregar un Movimiento de Caja
+![Pantalla agregar movimietno caja](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Movimiento%20de%20cajas/PantallaAgregarMovimientoCAjas.PNG?raw=true)
 
+* Descripción: mediante esta pantalla se le permitirá al usuario poder agregar un nuevo movimiento de caja. 
 
+* Funcionamiento: 
+1. El usuario ingresa la información solicitada en las áreas de texto correspondientes
+2. Se presiona el botón de agregar para almacenar un nuevo registro
+3. Si así lo desea el usuario se deberá presionar el botón de cancelar para salir de la pantalla.
+
+### Pantalla para Mostrar los movimientos de caja
+![Pantalla mostrar mc](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Movimiento%20de%20cajas/PantallaMostrarMovimientosCAjas.PNG?raw=true)
+
+* Descripción: mediante esta pantalla el usuario podrá ver todos los movimientos de caja que se ha realizado. 
+
+* Funcionamiento: 
+1. El usuario ingresa a la pantalla y se muestran todos los registros 
+2. Si así lo desea el usuario deberá presionar el botón de salir para cerrar la pantalla  
+
+### Pantalla para Agregar una Venta
+![Pantalla para hacer venta](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Ventas/PantallaVentas.PNG?raw=true)
+
+* Descripción: mediante esta pantalla el usuario podrá hacer ventas 
+
+* Funcionamiento: 
+1. El usuario mediante el código de barras podrá ir agregando los distintos productos a vender, los cuales aparecerán en la tabla, esto se podrá realizar ingresando el código de barras en el área de texto correspondiente y oprimir la tecla enter o bien dando clic en el botón de buscar.
+2. Una vez que ya estén los productos en la tabla el usuario podrá agregar un nueva cantidad para cada producto o bien eliminar el producto de la tabla, para lo primero deberá seleccionar el producto de la tabla y después oprimir la tecla C para que en la pantalla que le aparezca agregue la cantidad necesaria, para lo segundo bastara con dar doble clic sobre el producto y este se eliminara de la tabla.
+3. En la parte derecha de la pantalla se muestra información relevante para la venta en la cual se encuentra el total, este campo se actualizara conforme los procesos que se vallan realizando. 
+4. Cuando toda la información este completa se deberá presionar el botón de aceptar para realizar la venta.
+
+### Pantalla para Imprimir Reportes de Ventas
+![Pantalla para reportes](https://github.com/tecc2/AppTiendita/blob/master/images/Modulos/Reportes%20e%20Inventario/PantallaReportes.PNG?raw=true)        
+
+* Descripción: mediante esta pantalla el usuario podrá hacer la impresión de los reportes de ventas por día, semana o mes.
+
+* Funcionamiento: 
+1. El usuario ingresara a la pantalla y en la tabla le aparecerán todas las ventas que se hallan realizado.  
+2. En la parte de abajo este podrá seleccionar como quiere imprimir los reportes si por día, por semana o por mes, para cada una de estas opciones se federan eligir las opciones disponibles. 
+3. Una vez seleccionada la opción deseada se deberá presionar el botón de imprimir. 
+
+   
 
 
 
