@@ -93,39 +93,44 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 4. Una vez que se halla proporcionado la nueva informacion se debera precionar el boton de modificar para que se modifique la informacion del registro
 5. Si el usuario desea salir de la pantalla se debera precionar el boton de cancelar
 
-#modulo numero tres: cajas 
-### pantalla apertura de caja 
-![pantlla apertura de caja]
-(https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG)
+# Modulo Numero 3: Cajas 
+### Pantalla apertura de caja 
+![Pantalla para Abrir caja](https://github.com/tecc2/AppTiendita/blob/master/Cajas/Apertura.PNG?raw=true)
 
-* Descripción: esta pantalla le permitirá al usuario ingresar a la caja con la que podrá realizar operaciones que aga en ventas de los productos
+* Descripción: esta pantalla le permitirá al usuario ingresar a la caja con la que podrá realizar operaciones que haga en ventas de los productos
 
- *Funcionamiento:
+* Funcionamiento:
 1. el usuario proporcionara su id de registro
 2. registrara la cantidad de dinero con la que cuenta al momento.
-3. una vez llenado los datos que se piden en la ventana presionar el boton aceptar para que se registren los datos.
-4. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
+3. una vez llenado los datos que se piden en la ventana presionar el botón aceptar para que se registren los datos.
+4. si el usuario desea limpiar los campos, deberá presionar el botón limpiar para que limpie los datos en los campos de texto.
 5. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre. 
 
-### pantalla cierre de caja 
-![Pantalla de Cierre de caja]
-(https://github.com/tecc2/AppTiendita/blob/master/Cajas/Mostrar%20cajas.PNG?raw=true)
+### Pantalla cierre de caja 
+![Pantalla para cerrar caja](https://github.com/tecc2/AppTiendita/blob/master/Cajas/cierre%20caja.PNG?raw=true)
 
-*Descripcion: esta pantalla le permitira la usuario cerrar la caja cuando ya no tenga que realizar operaciones dentro de su horario de trabajo
+* Descripción: esta pantalla le permitirá la usuario cerrar la caja cuando ya no tenga que realizar operaciones dentro de su horario de trabajo
 
-*funcionamiento
+* Funcionamiento
 1. el usuario registrara su id de usuario
 2. el usuario registrara el id de caja que abrió.
 3. el usuario registrara la cantidad de dinero con la que cuenta antes de cerrar la caja.
-4. una vez llenado los campos, presionara el boton aceptar para que se guarden los datos.
-5. si el usuario desea buscar los datos, presionara el boton buscar y se llenaran los campos.
-6. si el usuario desea limpiar los campos, deberá presionar el boton limpiar para que limpie los datos en los campos de texto.
+4. una vez llenado los campos, presionara el botón aceptar para que se guarden los datos.
+5. si el usuario desea buscar los datos, presionara el botón buscar y se llenaran los campos.
+6. si el usuario desea limpiar los campos, deberá presionar el botón limpiar para que limpie los datos en los campos de texto.
 7. si el usuario desea salir, deberá presionar el botón cancelar y saldrá de la pantalla en que se encuentre.
 
-###Pantalla mostrar cajas
-![Pantalla mostrar cajas](         AppTiendita / Cajas /Mostrar cajas.PNG       )
+### Pantalla mostrar cajas
 
-*descripcion: en esta pantalla se le permitira al usuario ver las actividades que se han realizado en cada una de las cajas registradas en la aplicacion.
+![Pantallas para Mostrar cajas](https://github.com/tecc2/AppTiendita/blob/master/Cajas/Mostrar%20cajas.PNG?raw=true)
+
+* Descripción: en esta pantalla se le permitirá al usuario ver las actividades que se han realizado en cada una de las cajas registradas en la aplicación.
+
+* Funcionamiento.
+1. El usuario ingresa a la Pagina y podrá ver los registros guardados
+2. El usuario si así lo desea podrá ingresar el id de caja en el área de texto correspondiente para poder buscarla
+3. Una vez ingresada deberá dar clic en el botón de buscar y en la tabla se mostrara la coincidencia encontrada.
+4. Si el usuario así lo desea podrá volver a la tabla con todos los registros presionando el botón de limpiar  
 
 
 
