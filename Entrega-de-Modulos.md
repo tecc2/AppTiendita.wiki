@@ -182,6 +182,6 @@ Esta pantalla nos permite acceder a las dintintas pantallas de nuestra aplicacio
 * Funcionamiento: 
 1. El usuario ingresara a la pantalla y en la tabla se cargaran todos los registros de los productos con los que se cuenta en el inventario. 
 2. El usuario deberá presionar el botón de imprimir para imprimir el inventario
-3  Si así lo desea el usuario podrá oprimir el botón de cancelar para cerrar la pantalla. 
+3. Si así lo desea el usuario podrá oprimir el botón de cancelar para cerrar la pantalla. 
  
 
